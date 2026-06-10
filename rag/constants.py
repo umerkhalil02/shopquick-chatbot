@@ -1,0 +1,3 @@
+constants = {
+    "embedding_model": "all-MiniLM-L6-v2"
+}
