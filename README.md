@@ -2,7 +2,7 @@
 
 An AI-powered customer support chatbot for an e-commerce store, built with a **hybrid RAG + tool-calling architecture**.
 
-**Live Demo → https://shopquick-agent.streamlit.app**
+**Live Demo → https://shopquick-chatbot.streamlit.app/**
 
 ---
 
